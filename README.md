@@ -21,9 +21,7 @@ materials.
 Access my live technical notes and documentation
 hosted on Notion.
 
-- Linux Notes: YOUR_NOTION_LINK
-- Programming Notes: YOUR_NOTION_LINK
-- Web Development: YOUR_NOTION_LINK
+- Linux Notes:https://confused-wakeboard-1a2.notion.site/Linux-Notes-42cddd0577d4806b8265ea458d38da81
 
 ## 🎯 Purpose
 
@@ -38,5 +36,5 @@ resources are always welcome.
 
 ## 📌 Connect
 
-- GitHub: YOUR_GITHUB_PROFILE
-- LinkedIn: YOUR_LINKEDIN_PROFILE
+- GitHub:https://github.com/dibyanshsharma8
+- LinkedIn:https://www.linkedin.com/in/dibyansh-sharma-27091223b/
