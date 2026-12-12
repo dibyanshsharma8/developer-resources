@@ -21,7 +21,8 @@ materials.
 Access my live technical notes and documentation
 hosted on Notion.
 
-- Linux Notes:https://confused-wakeboard-1a2.notion.site/Linux-Notes-42cddd0577d4806b8265ea458d38da81
+- Linux Notes : https://confused-wakeboard-1a2.notion.site/Linux-Notes-42cddd0577d4806b8265ea458d38da81
+- MongoDb Notes : https://hospitable-parrotfish-b67.notion.site/MongoDB-Notes-36ab797dff4d80f6950dcd660f379ad8
 
 ## 🎯 Purpose
 
