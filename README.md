@@ -5,17 +5,6 @@ A centralized collection of my technical notes,
 programming resources, documentation, and learning
 materials.
 
-## 📚 Explore Resources
-
-| Category | Resources |
-|----------|-----------|
-| Linux | [Explore Notes](./linux/) |
-| Programming | [Explore Notes](./programming/) |
-| Web Development | [Explore Notes](./web-development/) |
-| DevOps | [Explore Notes](./devops/) |
-| Databases | [Explore Notes](./databases/) |
-| Computer Science | [Explore Notes](./computer-science/) |
-
 ## 🌐 Live Documentation
 
 Access my live technical notes and documentation
