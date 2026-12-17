@@ -12,7 +12,7 @@ hosted on Notion.
 
 - **Linux Notes:** [View Documentation](https://confused-wakeboard-1a2.notion.site/Linux-Notes-42cddd0577d4806b8265ea458d38da81)
 - **MongoDB Notes:** [View Documentation](https://hospitable-parrotfish-b67.notion.site/MongoDB-Notes-36ab797dff4d80f6950dcd660f379ad8)
-- - **JavaScript Script Loading Strategies (`async`, `defer` & Parsing Behaviour):** [Read Article](https://medium.com/@divyanshsharma122003/understanding-script-async-and-defer-in-javascript-78ba8459cdf5)
+- **JavaScript Script Loading Strategies (`async`, `defer` & Parsing Behaviour):** [Read Article](https://medium.com/@divyanshsharma122003/understanding-script-async-and-defer-in-javascript-78ba8459cdf5)
 
 ## 🎯 Purpose
 
